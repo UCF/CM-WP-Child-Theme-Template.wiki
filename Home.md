@@ -10,7 +10,7 @@ To ensure our projects are created with the latest configurations and README inf
 
 ### Instructions:
 
-1. [Create a new repo in Github using this template](https://github.com/UCF/CM-WP-Theme-Template/generate).
+1. [Create a new repo in Github using this template](https://github.com/UCF/CM-WP-Child-Theme-Template/generate).
 
 2. Pull down your new repo into your local development environment.
 

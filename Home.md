@@ -1,6 +1,8 @@
 ## What are these files?
 
-This template repo is a boilerplate set of files for WordPress child themes, for use in projects created by UCF Communications and Marketing (specifically, UCF Web Communications/Webcom).  It includes an opinionated set of build tool and linter configurations for rapid development of minified, optimized theme assets that follow our team's code standards.  The provided files assume the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme) is the parent theme, but this can be modified as needed.
+This template repo is a boilerplate set of files for WordPress child themes, for use in projects created by UCF Communications and Marketing (specifically, UCF Web Communications/Webcom).  It includes an opinionated set of build tool and linter configurations for rapid development of minified, optimized theme assets that follow our team's code standards.
+
+The provided files assume the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme) is the parent theme, but this can be modified as needed.
 
 ## How to create a new theme repo
 

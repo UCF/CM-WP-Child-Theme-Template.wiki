@@ -6,7 +6,7 @@ The provided files assume the [UCF WordPress Theme](https://github.com/UCF/UCF-W
 
 ## How to create a new theme repo
 
-To ensure our projects are created with the latest configurations and README information, CM devs should create new theme projects from this repo.  Use the guide below to get started:
+To ensure our projects are created with the latest configurations and README information, CM devs should create new child theme projects from this repo.  Use the guide below to get started:
 
 ### Instructions:
 

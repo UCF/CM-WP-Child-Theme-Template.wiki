@@ -21,9 +21,9 @@ To ensure our projects are created with the latest configurations and README inf
     `{{My Project}}` should be replaced with the **human-friendly name** of your project, e.g. `Main Site Theme`.
 
     You can perform a couple of project-wide find+replace commands in your IDE/editor to do this quickly.
-
-4. In `includes/config.php` and `includes/meta.php`, update the `MYPROJECT_` constant prefixes to use a prefix that's unique and appropriate for your project, e.g. `MAINSITE_`.
-5. In `includes/meta.php`, update the `myproject_` prefix used in the functions provided in the file to use a prefix that's unique and appropriate for your project, e.g. `mainsite_`.  Remember to also update references to functions used in action/filter hooks!
+4. In all included PHP files, update the default namespace name `MyProject` to a name that's unique and appropriate for your project, e.g. `MainSite`.
+5. In `includes/config.php` and `includes/meta.php`, update the `MYPROJECT_` constant prefixes to use a prefix that's unique and appropriate for your project, e.g. `MAINSITE_`.
+6. In `includes/meta.php`, update the `myproject_` prefix used in the functions provided in the file to use a prefix that's unique and appropriate for your project, e.g. `mainsite_`.  Remember to also update references to functions used in action/filter hooks!
 
 That's it!  From here, continue developing your theme as you would normally.  **Remember to fill in the remaining placeholder information for your project** in the README, CONTRIBUTING doc, and other files! (You can do a project-wide search for `{{` to locate all of these placeholders.)
 
